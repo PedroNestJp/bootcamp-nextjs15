@@ -1,0 +1,173 @@
+.aside {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+  padding: 18px 16px;
+  width: 300px;
+  height: fit-content;
+  position: sticky;
+  top: 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoImg {
+  height: 28px;
+  width: auto;
+}
+
+.logoMonogram {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #111827;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.brandText {
+  display: grid;
+  line-height: 1.05;
+}
+.brandTop {
+  color: #f5b301; /* amarelo do logo */
+  font-weight: 800;
+  font-size: 14px;
+}
+.brandBottom {
+  color: #111827;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.addBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: none;
+  background: #0f172a;
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.rule {
+  border: none;
+  height: 1px;
+  background: var(--color-border);
+  margin: 16px 0;
+}
+
+.ruleSoft {
+  border: none;
+  height: 1px;
+  background: #e7e9ee;
+  margin: 12px 8px;
+}
+
+.menu {
+  display: grid;
+  gap: 10px;
+}
+
+/* item base */
+.item {
+  display: grid;
+  grid-template-columns: 36px 1fr 20px;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  text-align: left;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 12px;
+  cursor: pointer;
+}
+.item:hover {
+  border-color: #cfd4dc;
+}
+
+/* ícone em badge arredondada */
+.iconBadge {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+  border: 1px solid var(--color-border);
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+/* estados de cor iguais ao Figma */
+.iconActive {
+  background: var(--color-primary-weak); /* azul claro */
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+.iconDone {
+  background: #e9ffef; /* verde claro */
+  color: var(--color-success);
+  border-color: #b8f2c4;
+}
+.iconIdle {
+  background: #f8fafc;
+  color: #94a3b8;
+  border-color: var(--color-border);
+}
+
+.itemText {
+  display: grid;
+  gap: 2px;
+}
+.itemLabel {
+  color: var(--color-text);
+  font-weight: 700;
+}
+.itemDesc {
+  color: var(--color-text-soft);
+  font-size: var(--font-size-sm);
+}
+
+/* visual do item por estado */
+.itemActive {
+  border-color: var(--color-primary);
+  background: var(--color-primary-weak);
+}
+.itemDone {
+  border-color: #c7f9d3;
+  background: #f0fdf4;
+}
+.itemIdle {
+  border-color: var(--color-border);
+  background: var(--color-white);
+}
+
+.doneMark {
+  color: var(--color-success);
+  font-size: 14px;
+}
+.spacer {
+  width: 20px;
+  height: 1px;
+}

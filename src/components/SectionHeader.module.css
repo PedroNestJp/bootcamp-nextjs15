@@ -1,0 +1,40 @@
+.header {
+  display: grid;
+  gap: 16px;
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.kicker {
+  color: var(--color-text-soft);
+}
+.step {
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+.rule {
+  height: 1px;
+  background: var(--color-border);
+}
+.main {
+  display: grid;
+  gap: 10px;
+  position: relative;
+}
+.h1 {
+  font-size: 42px;
+  line-height: 1.1;
+  color: #374151;
+  letter-spacing: 0.2px;
+}
+.sub {
+  color: var(--color-text-soft);
+  max-width: 780px;
+}
+.right {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
